@@ -1,0 +1,1 @@
+def add_numbers(a, b):\n    return a + b\n\ndef subtract_numbers(a, b):\n    return a - b\n\n# Example usage:\nnum1 = 10\nnum2 = 5\n\nresult_add = add_numbers(num1, num2)\nresult_subtract = subtract_numbers(num1, num2)\n\nprint(f"{num1} + {num2} = {result_add}")\nprint(f"{num1} - {num2} = {result_subtract}")
